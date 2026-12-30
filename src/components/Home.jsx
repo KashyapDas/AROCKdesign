@@ -36,10 +36,10 @@ const Home = () => {
     <div className='bg-transparent z-30 overflow-hidden'>
         <div  className={`${style.gilroyHeavy} mainHeading font-black text-[25vw] uppercase flex absolute top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] overflow-hidden`}>
             <h2>A</h2>
-            <h2>r</h2>
-            <h2>o</h2>
-            <h2>c</h2>
-            <h2>k</h2>
+            <h2>R</h2>
+            <h2>O</h2>
+            <h2>C</h2>
+            <h2>K</h2>
         </div>
 
         <div className={`${style.gilroyRegular} font-black flex items-center justify-between absolute top-[78%] left-[47%] -translate-x-[47%] -translate-y-[78%] w-[85%]`}>
